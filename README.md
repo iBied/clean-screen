@@ -16,9 +16,11 @@ Imágenes, GIF, WebP animados o vídeos en bucle. Incluye **9 fondos de ejemplo*
 ![Fondos de ejemplo](capturas/7-fondos.jpg)
 
 ### 📂 Cajón de apps de cristal
-Las apps se agrupan solas en **Google, Juegos, Emuladores, Ports y Otras**. La opacidad se ajusta con el icono de arriba a la derecha.
+Las apps se agrupan solas en **Google, Juegos, Emuladores, Ports y Otras**. También puedes **crear tus carpetas**, ponerles nombre y elegir cuántas apps se ven sin abrirlas: 4, 6, 8 o todas. La opacidad se ajusta con el icono de arriba a la derecha.
 
 ![Cajón de apps](capturas/2-cajon.jpg)
+
+![Menú de una carpeta](capturas/8-carpeta.jpg)
 
 ### 🧩 Widgets
 | Widget | Qué hace |
@@ -27,7 +29,7 @@ Las apps se agrupan solas en **Google, Juegos, Emuladores, Ports y Otras**. La o
 | **Seguir jugando** | Los últimos juegos y emuladores que has abierto desde la app |
 | **Batería** | Porcentaje, temperatura y tiempo restante aproximado |
 | **Almacenamiento** | Espacio libre en la memoria interna y la microSD |
-| **Música** | Lo que suena, con anterior, pausa y siguiente |
+| **Música** | Lo que suena, con anterior, pausa, siguiente y volumen propio |
 
 ![Reloj, batería y música sobre un fondo fijo](capturas/6-reloj.jpg)
 
@@ -44,11 +46,16 @@ Una barra fina encima de tus juegos con **FPS, CPU, GPU, RAM y batería**. No re
 
 ![Barra de rendimiento y sus ajustes](capturas/5-barra.jpg)
 
+### 🎵 Música encima de los juegos
+Una nota flotante abre y esconde el reproductor sin salir del juego: pausa, cambia de canción y **sube o baja solo la música**, sin tocar el sonido del juego. Se activa en la lista de widgets, en *Música en juegos*.
+
+![Reproductor encima de un juego](capturas/9-musica.jpg)
+
 ## Cómo se usa
 1. Descarga [CleanScreen.apk](https://github.com/iBied/clean-screen/releases/latest/download/CleanScreen.apk), instálalo y ábrelo.
 2. **Desliza** a izquierda o derecha para cambiar de fondo.
 3. **Doble toque** en el fondo para abrir el menú: añadir o quitar fondos y *Usar como launcher principal*.
-4. **Botón flotante:** abre el cajón de apps. Arrástralo para moverlo. Dentro del cajón, **mantén pulsada una app** para cambiarla de carpeta.
+4. **Botón flotante:** abre el cajón de apps. Arrástralo para moverlo. Dentro del cajón, **mantén pulsada una app** para cambiarla de carpeta, o **una carpeta** para cambiar su nombre, sus apps y cuántas se ven. Con *Nueva carpeta* creas las tuyas.
 5. **Widgets:** abre el cajón y pulsa el icono de arriba a la izquierda. **Mantén pulsado un widget** para moverlo, tirar de la esquina para cambiar su tamaño, elegir color y opacidad o quitarlo con la ✕.
 6. **Velocímetro:** activa la barra de rendimiento. La primera vez hay que permitir *Mostrar sobre otras apps*. Con el botón de deslizadores cambias su color y opacidad.
 
@@ -60,6 +67,7 @@ La app te avisa cuando hay una versión nueva.
 - Necesita **Android 12 o superior**. El reloj de cristal líquido, **Android 13**; en Android 12 se ve translúcido.
 - Probada en la **Odin 3 Portal**. En otras consolas puede comportarse distinto, y los datos que el sistema no dé salen como `--`.
 - El widget de **música** pide *acceso a las notificaciones* porque Android lo exige para saber qué suena. La app no lee tus notificaciones. Si no te deja activarlo: Ajustes → Aplicaciones → Clean Screen → ⋮ → *Permitir ajustes restringidos*.
+- El **volumen de la música** solo sale con reproductores que lo permiten. Probado con Spotify (solo mientras suena una canción: ni en pausa ni en los anuncios) y con la app Música de la Odin. Si no aparece, cierra el reproductor y ábrelo otra vez.
 - *Seguir jugando* solo cuenta lo que abras desde Clean Screen.
 - La barra no se ve dentro de los Ajustes de Android: el sistema la oculta ahí.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
