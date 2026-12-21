@@ -11,9 +11,13 @@ Deja limpia la pantalla de tu consola Android: tu fondo a pantalla completa (tam
 ## Qué lleva
 
 ### 🖼 Fondos fijos y animados
-Imágenes, GIF, WebP animados o vídeos en bucle. Incluye **9 fondos de ejemplo** hechos para la app, 5 animados y 4 fijos. Con una app o un juego delante, el fondo se para y no gasta.
+Imágenes, GIF, WebP animados o vídeos en bucle. Incluye **10 fondos de ejemplo** hechos para la app, 6 animados y 4 fijos. El *Infinito*, nuevo en la v1.2, va a juego con la Odin 3 Portal Cold Grey. Con una app o un juego delante, el fondo se para y no gasta.
 
-![Fondos de ejemplo](capturas/7-fondos.jpg)
+![Fondo Infinito](capturas/10-infinito.jpg)
+
+![Los otros 9 fondos de ejemplo](capturas/7-fondos.jpg)
+
+Si ya usabas la app: doble toque → *Añadir fondos de ejemplo*.
 
 ### 📂 Cajón de apps de cristal
 Las apps se agrupan solas en **Google, Juegos, Emuladores, Ports y Otras**. También puedes **crear tus carpetas**, ponerles nombre y elegir cuántas apps se ven sin abrirlas: 4, 6, 8 o todas. La opacidad se ajusta con el icono de arriba a la derecha.
@@ -61,7 +65,9 @@ Una nota flotante abre y esconde el reproductor sin salir del juego: pausa, camb
 
 Para volver a tu launcher de antes: doble toque → *Cambiar de launcher*.
 
-La app te avisa cuando hay una versión nueva.
+La app te avisa cuando hay una versión nueva. Desde la **v1.2** lo mira cada hora y en cuanto hay internet, y también puedes pedírselo: doble toque → *Buscar actualizaciones*.
+
+Si Android deja de usarla como launcher aunque salga marcada en los ajustes: **Ajustes → Aplicaciones → Aplicaciones predeterminadas → Aplicación de inicio**, elige otra y vuelve a elegir *Clean Screen*.
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior**. El reloj de cristal líquido, **Android 13**; en Android 12 se ve translúcido.
@@ -72,6 +78,6 @@ La app te avisa cuando hay una versión nueva.
 - La barra no se ve dentro de los Ajustes de Android: el sistema la oculta ahí.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
 
-¿Tu consola tiene dos pantallas? Mira [Clean Second Screen](https://github.com/iBied/clean-second-screen).
+¿Tu consola tiene dos pantallas? Mira [Clean Dual Screen](https://github.com/iBied/clean-dual-screen).
 
 ▶ [Suscríbete a iBied en YouTube](https://www.youtube.com/@iBied?sub_confirmation=1)
