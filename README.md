@@ -59,7 +59,7 @@ Una nota flotante abre y esconde el reproductor sin salir del juego: pausa, camb
 1. Descarga [CleanScreen.apk](https://github.com/iBied/clean-screen/releases/latest/download/CleanScreen.apk), instálalo y ábrelo.
 2. **Desliza** a izquierda o derecha para cambiar de fondo.
 3. **Doble toque** en el fondo para abrir el menú: añadir o quitar fondos y *Usar como launcher principal*.
-4. **Botón flotante:** abre el cajón de apps. Arrástralo para moverlo. Dentro del cajón, **mantén pulsada una app** para cambiarla de carpeta, o **una carpeta** para cambiar su nombre, sus apps y cuántas se ven. Con *Nueva carpeta* creas las tuyas.
+4. **Botón flotante:** abre el cajón de apps. Arrástralo para moverlo. Dentro del cajón, **mantén pulsada una app** para cambiarla de carpeta o desinstalarla (Android te pide confirmarlo), o **una carpeta** para cambiar su nombre, sus apps y cuántas se ven. Con *Nueva carpeta* creas las tuyas.
 5. **Widgets:** abre el cajón y pulsa el icono de arriba a la izquierda. **Mantén pulsado un widget** para moverlo, tirar de la esquina para cambiar su tamaño, elegir color y opacidad o quitarlo con la ✕.
 6. **Velocímetro:** activa la barra de rendimiento. La primera vez hay que permitir *Mostrar sobre otras apps*. Con el botón de deslizadores cambias su color y opacidad.
 
